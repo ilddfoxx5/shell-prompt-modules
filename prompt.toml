@@ -1,0 +1,22 @@
+# Settings for shell-prompt-modules.
+# Copy this file to ~/.config/prompt.toml and edit what you like.
+
+[prompt]
+# Order of the segments that get joined into PS1.
+segments = ["user", "cwd", "git", "exit"]
+# Text placed between segments.
+separator = " "
+
+[colors]
+user = "1;32"
+cwd = "1;34"
+git = "1;35"
+exit_ok = "1;32"
+exit_fail = "1;31"
+
+[git]
+show_dirty = true
+max_branch_length = 32
+
+[exit]
+warn_after = 1
